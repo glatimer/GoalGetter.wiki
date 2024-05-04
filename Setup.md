@@ -21,5 +21,7 @@ git push -u origin main
 
 
 ## VSCode Automated 
-Open a new window in VSCode and click on "Clone Git Repository...".  Then follow the instructions.
+Open a new window in VSCode and click on "Clone Git Repository...".  
+Then click "Clone From GitHub". 
+Then follow the instructions.
 
