@@ -13,9 +13,11 @@ git push -u origin main
 
 
 ## Pushing a repo from the command line   
-```git remote add origin https://github.com/glatimer/GoalGetter.git
+```
+git remote add origin https://github.com/glatimer/GoalGetter.git
 git branch -M main
-git push -u origin main```  
+git push -u origin main  
+```  
 
 
 ## VSCode Automated 
